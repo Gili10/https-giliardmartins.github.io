@@ -1,6 +1,6 @@
 # Giliard Gomes Martins — Portfólio
 
-Portfólio pessoal de Giliard Gomes Martins, com projetos acadêmicos e práticos em desenvolvimento de software, Python, visão computacional, estruturas de dados e fundamentos de AWS.
+Portfólio pessoal de Giliard Gomes Martins, com projetos acadêmicos e práticos em desenvolvimento de software, Python, visão computacional, realidade virtual, estruturas de dados e fundamentos de AWS.
 
 ## Visualização
 
@@ -8,10 +8,11 @@ O site estático é composto por `index.html` e `styles.css`. Para visualizar lo
 
 ## Projetos em destaque
 
-- **Classificação de células sanguíneas com CNNs** — trabalho de conclusão desenvolvido em equipe. Giliard Gomes Martins é coautor; o repositório e os créditos completos estão no [repositório da equipe](https://github.com/angelakretschmann/TCC-eng-software).
+- **Classificação de células sanguíneas com CNNs** — TCC desenvolvido em equipe. Giliard Gomes Martins é coautor, junto com Alejandro Carvalho e Ângela Kretschmann, sob orientação do Prof. Gian Brustolin. Consulte o [repositório da equipe](https://github.com/angelakretschmann/TCC-eng-software).
+- **Projeto imersivo Unity AR/VR** — projeto acadêmico com vídeo de demonstração, avaliado com nota 100/100. Confira o [repositório e a demonstração](https://github.com/Gili10/-unity-ar-vr-nota100).
 - **Triagem hospitalar e tabela hash** — atividade acadêmica de estruturas de dados em [Gili10/triagem-hospitalar-e-hash-estados](https://github.com/Gili10/triagem-hospitalar-e-hash-estados).
 - **Laboratórios AWS** — exercícios de estudo em serviços de nuvem, disponíveis na [lista de repositórios AWS](https://github.com/Gili10?tab=repositories&q=aws).
-- **Estudos com imagens celulares** — repositório individual de estudos, separado do TCC em equipe: [Gili10/estudo-imagens-celulares](https://github.com/Gili10/estudo-imagens-celulares).
+- **Estudos com imagens celulares** — repositório individual, separado do TCC em equipe: [Gili10/estudo-imagens-celulares](https://github.com/Gili10/estudo-imagens-celulares).
 
 ## Acessibilidade e responsividade
 
