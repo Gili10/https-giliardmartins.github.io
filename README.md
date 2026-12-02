@@ -1,2 +1,22 @@
-# https-giliardmartins.github.io
-Site pessoal de Giliard Martins — desenvolvedor front-end com foco em acessibilidade, usabilidade e soluções criativas. Criado com HTML, CSS e JavaScript puro, este projeto apresenta portfólio, contato e blog técnico.
+# Giliard Gomes Martins — Portfólio
+
+Portfólio pessoal de Giliard Gomes Martins, com projetos acadêmicos e práticos em desenvolvimento de software, Python, visão computacional, estruturas de dados e fundamentos de AWS.
+
+## Visualização
+
+O site estático é composto por `index.html` e `styles.css`. Para visualizar localmente, abra `index.html` no navegador. Não requer instalação de dependências nem etapa de build.
+
+## Projetos em destaque
+
+- **Classificação de células sanguíneas com CNNs** — trabalho de conclusão desenvolvido em equipe. Giliard Gomes Martins é coautor; o repositório e os créditos completos estão no [repositório da equipe](https://github.com/angelakretschmann/TCC-eng-software).
+- **Triagem hospitalar e tabela hash** — atividade acadêmica de estruturas de dados em [Gili10/triagem-hospitalar-e-hash-estados](https://github.com/Gili10/triagem-hospitalar-e-hash-estados).
+- **Laboratórios AWS** — exercícios de estudo em serviços de nuvem, disponíveis na [lista de repositórios AWS](https://github.com/Gili10?tab=repositories&q=aws).
+- **Estudos com imagens celulares** — repositório individual de estudos, separado do TCC em equipe: [Gili10/estudo-imagens-celulares](https://github.com/Gili10/estudo-imagens-celulares).
+
+## Acessibilidade e responsividade
+
+A página usa estrutura semântica, link para pular ao conteúdo, navegação por teclado, estados de foco visíveis, layout adaptável a telas menores e respeito à preferência por movimento reduzido.
+
+## Contato
+
+Acesse [github.com/Gili10](https://github.com/Gili10) para ver os projetos e entrar em contato.
